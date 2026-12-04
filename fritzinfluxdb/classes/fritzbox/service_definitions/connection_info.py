@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #  Copyright (c) 2022 - 2023 Ricardo Bartels. All rights reserved.
-#
+#  Modified and maintained by wolkenlosIT.
 #  fritzinfluxdb.py
 #
 #  This work is licensed under the terms of the MIT license.
