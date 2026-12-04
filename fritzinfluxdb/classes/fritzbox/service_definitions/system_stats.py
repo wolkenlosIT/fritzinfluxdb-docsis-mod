@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 #  Copyright (c) 2022 - 2023 Ricardo Bartels. All rights reserved.
-#
+#  Modified and maintained by wolkenlosIT.
 #  fritzinfluxdb.py
 #
 #  This work is licensed under the terms of the MIT license.
@@ -23,7 +23,7 @@ def prepare_json_response_data(response):
 lua_services.append(
     {
         "name": "System Stats",
-        "os_min_versions": "7.29",
+        "os_min_versions": "8.00",
         "method": "POST",
         "params": {
             "page": "ecoStat",
@@ -68,7 +68,7 @@ lua_services.append(
 lua_services.append(
     {
         "name": "Energy Stats",
-        "os_min_versions": "7.29",
+        "os_min_versions": "8.00",
         "method": "POST",
         "params": {
             "page": "energy",
